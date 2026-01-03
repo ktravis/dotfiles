@@ -143,41 +143,32 @@
     };
   };
 
-  # List packages installed in system profile. To search, run:
-  # $ nix search wget
   environment.systemPackages = with pkgs; [
-    # clang
+    alejandra
+    alsa-lib
+    brave
     curl
     discord
     fzf
     gcc
     git
+    gnome-tweaks
+    gnomeExtensions.appindicator
+    go
     kitty
-    # llvm
-    # neovim
+    luajitPackages.luarocks
     nixd
     oh-my-zsh
     pkg-config
     ripgrep
-    vim
-    wget
-    brave
-    go
-    alejandra
-
-    luajitPackages.luarocks
-
-    gnomeExtensions.appindicator
-    gnome-tweaks
-
     steam-devices-udev-rules
-
-    alsa-lib
     udev
     unzip
+    vim
     vulkan-headers
     vulkan-loader
     vulkan-tools
+    wget
   ];
 
   fonts.packages = with pkgs; [
