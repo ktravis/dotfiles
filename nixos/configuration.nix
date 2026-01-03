@@ -120,6 +120,7 @@
     libssh
     libxkbcommon
     libxml2
+    libnotify
     openssl
     stdenv.cc.cc
     stdenv.cc.cc.lib
@@ -157,6 +158,7 @@
     go
     jq
     kitty
+    libnotify
     luajitPackages.luarocks
     nixd
     oh-my-zsh
