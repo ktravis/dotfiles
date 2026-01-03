@@ -161,6 +161,7 @@
     libnotify
     luajitPackages.luarocks
     nixd
+    nix-output-monitor
     oh-my-zsh
     pkg-config
     ripgrep

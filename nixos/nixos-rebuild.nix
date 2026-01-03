@@ -30,8 +30,7 @@
 
       echo "NixOS Rebuilding..."
 
-      # Rebuild, output simplified errors, log trackebacks
-      sudo nixos-rebuild switch &>nixos-switch.log || (cat nixos-switch.log | grep --color error && exit 1)
+      sudo nixos-rebuild --upgrade switch --log-format internal-json |& nom --json
 
       # Get current generation metadata
       current=$(nixos-rebuild list-generations --json | jq '.[] | select (.current == true) | "\(.generation)"')
