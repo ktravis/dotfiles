@@ -155,6 +155,7 @@
     gnome-tweaks
     gnomeExtensions.appindicator
     go
+    jq
     kitty
     luajitPackages.luarocks
     nixd
