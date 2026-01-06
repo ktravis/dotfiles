@@ -1,0 +1,8 @@
+[user]
+	name = Kyle Travis
+	email = kylemtravis@gmail.com
+
+[credential]
+	helper = store
+[init]
+	defaultBranch = main
