@@ -36,7 +36,7 @@
       current=$(nixos-rebuild list-generations --json | jq '.[] | select (.current == true) | "\(.generation)"')
 
       # Commit all changes witih the generation metadata
-      git commit -am "$current"
+      git commit -am "nixos config generation $current"
 
       # Back to where you were
       popd
