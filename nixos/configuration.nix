@@ -67,6 +67,18 @@
 
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
+  security.sudo.extraRules = [
+    # Allow rootless sudo for wheel group
+    {
+      groups = ["wheel"];
+      commands = [
+        {
+          command = "ALL";
+          options = ["SETENV" "NOPASSWD"];
+        }
+      ];
+    }
+  ];
   services.pipewire = {
     enable = true;
     alsa.enable = true;
@@ -78,7 +90,15 @@
     isNormalUser = true;
     description = "Kyle";
     extraGroups = ["networkmanager" "wheel"];
-    packages = with pkgs; [rustup];
+    packages = with pkgs; [
+      brave
+      discord
+      fzf
+      go
+      kitty
+      rustup
+      stow
+    ];
     shell = pkgs.zsh;
   };
 
@@ -147,17 +167,12 @@
   environment.systemPackages = with pkgs; [
     alejandra
     alsa-lib
-    brave
     curl
-    discord
-    fzf
     gcc
     git
     gnome-tweaks
     gnomeExtensions.appindicator
-    go
     jq
-    kitty
     libnotify
     luajitPackages.luarocks
     nixd
