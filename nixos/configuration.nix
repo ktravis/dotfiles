@@ -187,6 +187,7 @@
     vulkan-headers
     vulkan-loader
     vulkan-tools
+    wayclip
     wget
   ];
 
