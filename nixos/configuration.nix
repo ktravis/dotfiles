@@ -186,6 +186,7 @@
     git
     gnome-tweaks
     gnomeExtensions.appindicator
+    gnumake
     jq
     libnotify
     luajitPackages.luarocks
