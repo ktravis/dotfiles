@@ -98,6 +98,7 @@
       gearlever
       go
       kitty
+      ollama-cuda
       rustup
       stow
     ];
