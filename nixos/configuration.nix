@@ -31,6 +31,7 @@
   hardware.bluetooth.enable = true;
   hardware.enableRedistributableFirmware = true;
   services.fwupd.enable = true;
+  services.flatpak.enable = true;
 
   time.timeZone = "America/New_York";
 
