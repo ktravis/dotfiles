@@ -142,6 +142,7 @@
     libxkbcommon
     libxml2
     libnotify
+    wayland
     openssl
     stdenv.cc.cc
     stdenv.cc.cc.lib
