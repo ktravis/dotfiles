@@ -2,7 +2,13 @@
   config,
   pkgs,
   ...
-}: {
+}: let
+  latest =
+    import
+    (builtins.fetchTarball "https://github.com/nixos/nixpkgs/tarball/nixos-25.11")
+    # reuse the current configuration
+    {config = config.nixpkgs.config;};
+in {
   imports = [
     ./nixos-rebuild.nix
   ];
@@ -103,6 +109,8 @@
       lmstudio
       rustup
       stow
+
+      latest.ollama
     ];
     shell = pkgs.zsh;
   };
