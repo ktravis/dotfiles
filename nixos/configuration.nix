@@ -141,6 +141,7 @@
     fribidi
     gcc
     harfbuzz
+    libdrm
     libgbm
     libgcc
     libsodium
