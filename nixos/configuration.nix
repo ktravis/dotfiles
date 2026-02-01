@@ -140,6 +140,7 @@
     freetype
     fribidi
     gcc
+    harfbuzz
     libgcc
     libsodium
     libssh
