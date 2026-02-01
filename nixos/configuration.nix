@@ -99,6 +99,7 @@
       go
       kitty
       ollama-cuda
+      lmstudio
       rustup
       stow
     ];
