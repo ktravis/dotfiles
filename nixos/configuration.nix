@@ -94,6 +94,7 @@
       brave
       discord
       fzf
+      gearlever
       go
       kitty
       rustup
