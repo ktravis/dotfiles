@@ -110,7 +110,7 @@ in {
       rustup
       stow
 
-      latest.ollama
+      latest.ollama-cuda
     ];
     shell = pkgs.zsh;
   };
