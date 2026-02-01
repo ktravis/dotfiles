@@ -135,6 +135,7 @@
     attr
     bzip2
     curl
+    e2fsprogs
     expat
     fontconfig
     freetype
