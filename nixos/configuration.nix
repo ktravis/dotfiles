@@ -136,6 +136,7 @@
     bzip2
     curl
     fontconfig
+    fribidi
     gcc
     libgcc
     libsodium
