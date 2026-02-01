@@ -135,6 +135,7 @@
     attr
     bzip2
     curl
+    fontconfig
     gcc
     libgcc
     libsodium
@@ -142,12 +143,12 @@
     libxkbcommon
     libxml2
     libnotify
-    wayland
     openssl
     stdenv.cc.cc
     stdenv.cc.cc.lib
     systemd
     util-linux
+    wayland
     xorg.libX11
     xorg.libXcursor
     xorg.libXi
