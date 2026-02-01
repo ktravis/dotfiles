@@ -98,7 +98,6 @@
       gearlever
       go
       kitty
-      ollama-cuda
       python314
       uv
       lmstudio
@@ -182,9 +181,9 @@
   };
 
   environment.systemPackages = with pkgs; [
+    cudaPackages_12_2.cudatoolkit
     alejandra
     alsa-lib
-    cudatoolkit_11
     curl
     gcc
     git
