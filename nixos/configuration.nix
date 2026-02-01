@@ -167,6 +167,7 @@
   environment.systemPackages = with pkgs; [
     alejandra
     alsa-lib
+    cudatoolkit_11
     curl
     gcc
     git
