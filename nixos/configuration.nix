@@ -95,7 +95,6 @@
       discord
       fzf
       go
-      jan
       kitty
       rustup
       stow
