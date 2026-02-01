@@ -136,6 +136,7 @@
     bzip2
     curl
     fontconfig
+    freetype
     fribidi
     gcc
     libgcc
