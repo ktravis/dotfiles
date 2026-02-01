@@ -144,6 +144,7 @@
     libdrm
     libgbm
     libgcc
+    libgpg-error
     libsodium
     libssh
     libxkbcommon
