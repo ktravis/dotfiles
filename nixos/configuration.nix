@@ -99,6 +99,8 @@
       go
       kitty
       ollama-cuda
+      python314
+      uv
       lmstudio
       rustup
       stow
