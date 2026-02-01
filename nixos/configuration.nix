@@ -135,6 +135,7 @@
     attr
     bzip2
     curl
+    expat
     fontconfig
     freetype
     fribidi
