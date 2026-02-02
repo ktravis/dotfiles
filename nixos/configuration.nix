@@ -3,9 +3,9 @@
   pkgs,
   ...
 }: let
-  latest =
+  unstable =
     import
-    (builtins.fetchTarball "https://github.com/nixos/nixpkgs/tarball/nixos-25.11")
+    (builtins.fetchTarball "https://github.com/nixos/nixpkgs/tarball/master")
     # reuse the current configuration
     {config = config.nixpkgs.config;};
 in {
@@ -110,7 +110,7 @@ in {
       rustup
       stow
 
-      latest.ollama-cuda
+      unstable.ollama-cuda
     ];
     shell = pkgs.zsh;
   };
