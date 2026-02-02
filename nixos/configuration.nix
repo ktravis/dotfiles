@@ -109,6 +109,7 @@ in {
       lmstudio
       rustup
       stow
+      tailscale
 
       unstable.ollama-cuda
     ];
