@@ -109,7 +109,6 @@ in {
       lmstudio
       rustup
       stow
-      tailscale
 
       unstable.ollama-cuda
     ];
@@ -208,6 +207,7 @@ in {
     pkg-config
     ripgrep
     steam-devices-udev-rules
+    tailscale
     udev
     unzip
     vim
@@ -229,6 +229,7 @@ in {
     dina-font
     proggyfonts
   ];
+  services.tailscale.enable = true;
   services.logind = {lidSwitch = "suspend-then-hibernate";};
   services.systembus-notify.enable = true;
 
