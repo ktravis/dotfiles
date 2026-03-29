@@ -73,6 +73,7 @@ in {
   services.printing.enable = true;
 
   services.pulseaudio.enable = false;
+  security.pki.certificateFiles = [/home/ktravis/ca.crt];
   security.rtkit.enable = true;
   security.sudo.extraRules = [
     # Allow rootless sudo for wheel group
@@ -110,7 +111,7 @@ in {
       rustup
       stow
 
-      unstable.ollama-cuda
+      # unstable.ollama-cuda
     ];
     shell = pkgs.zsh;
   };
@@ -207,7 +208,7 @@ in {
     pkg-config
     ripgrep
     steam-devices-udev-rules
-    tailscale
+    unstable.tailscale
     udev
     unzip
     vim
