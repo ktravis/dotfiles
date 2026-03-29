@@ -73,7 +73,11 @@ in {
   services.printing.enable = true;
 
   services.pulseaudio.enable = false;
-  security.pki.certificateFiles = [/home/ktravis/ca.crt];
+  security.pki.certificateFiles = [
+    /home/ktravis/ca.crt
+    /home/ktravis/ptan-client.crt
+    /home/ktravis/ptan-client.key
+  ];
   security.rtkit.enable = true;
   security.sudo.extraRules = [
     # Allow rootless sudo for wheel group
