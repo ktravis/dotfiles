@@ -205,6 +205,7 @@ in {
     nixd
     nix-output-monitor
     oh-my-zsh
+    openssl
     pkg-config
     ripgrep
     steam-devices-udev-rules
