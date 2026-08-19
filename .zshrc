@@ -112,11 +112,3 @@ alias gd="git diff"
 alias gcm="git commit -m"
 
 export PATH=$HOME/.local/bin/:$PATH
-
-# eval "$(zellij setup --generate-auto-start zsh)"
-export PATH="/home/ktravis/.local/bin:$PATH"
-
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:/home/ktravis/.lmstudio/bin"
-# End of LM Studio CLI section
-
