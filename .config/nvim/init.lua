@@ -2,10 +2,10 @@
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
-USER = os.getenv 'USER'
-SWAPDIR = '/home/' .. USER .. '/.config/nvim/swap//'
-BACKUPDIR = '/home/' .. USER .. '/.config/nvim/backup//'
-UNDODIR = '/home/' .. USER .. '/.config/nvim/undo//'
+HOME = os.getenv 'HOME'
+SWAPDIR = HOME .. '/.config/nvim/swap//'
+BACKUPDIR = HOME .. '/.config/nvim/backup//'
+UNDODIR = HOME .. '/.config/nvim/undo//'
 
 if vim.fn.isdirectory(SWAPDIR) == 0 then
   vim.fn.mkdir(SWAPDIR, 'p', '0o700')
@@ -589,7 +589,6 @@ require('lazy').setup({
   {
     'nvim-treesitter/nvim-treesitter',
     build = ':TSUpdate',
-    main = 'nvim-treesitter.configs', -- Sets main module to use for opts
     -- [[ Configure Treesitter ]] See `:help nvim-treesitter`
     opts = {
       ensure_installed = {

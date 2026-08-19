@@ -111,6 +111,8 @@ alias gs="git status"
 alias gd="git diff"
 alias gcm="git commit -m"
 
+export PATH=$HOME/.local/bin/:$PATH
+
 # eval "$(zellij setup --generate-auto-start zsh)"
 export PATH="/home/ktravis/.local/bin:$PATH"
 
